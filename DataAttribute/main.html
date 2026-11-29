@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+
+<html>
+  <head>
+    <title>Data Attribute</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+
+  <body>
+    <button id="btn-toggle" type="button">Toggle data-* attribute</button>
+    <div class="callout">...</div>
+    <div class="callout" data-variant="note">...</div>
+    <div class="callout" data-variant="warning">...</div>
+  </body>
+
+  <script>
+    const callOut = document.querySelector('[data-variant="warning"]');
+    function handleToggle()
+    {
+
+      callOut.toggleAttribute("data-variant");
+    }
+
+    document.getElementById("btn-toggle").addEventListener("click", handleToggle);
+
+  </script>
+
+</html>
