@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Fetch</title>
+  </head>
+
+  <body>
+    <p id="demo"></p>
+    <h1>Hi</h1>
+  </body>
+
+  <script>
+    let fn = "data.txt";
+
+    fetch(fn, {
+      method: "GET",
+      headers: { "Content-Type": "application/json" },
+    })
+      .then((res) => res.json())
+      .then((data) => console.log(data))
+      .catch((err) => console.error(err));
+
+
+    function Display(data)
+    {
+      document.getElementById("demo").innerHTML = data;
+    }
+  </script>
+</html>
