@@ -9,11 +9,13 @@
   <body>
     <table style = "width: 100%" >
       <caption> This is a table caption </caption>
+      <thead>
         <tr>
           <th width = "10%"> Name </th>
           <th width = "10%"> Age </th>
           <th width = "10%"> Gender </th>
-      </tr>
+        </tr>
+      </thead>
 
       <tbody>
         <tr>
@@ -30,6 +32,18 @@
           <td> Male </td>
         </tr>
       </tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="3">
+            Kinh Kha
+          </td>
+        </tr>
+      </tfoot>
     </table>
   </body>
+
+  <script>
+    const table = document.querySelector("table");
+  </script>
 </html>

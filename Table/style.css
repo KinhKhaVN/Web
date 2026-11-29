@@ -23,4 +23,12 @@ tr
   border-bottom: 1px solid black;
 }
 
+tfoot
+{
+  color: yellow;
+  background-color: #902200;
+}
+
+
 tr:hover {background-color: #D6EEEE;}
+td:hover {background-color: #902200;}
