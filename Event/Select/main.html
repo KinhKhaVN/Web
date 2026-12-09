@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+
+<html>
+  <head>
+    <title>Select Event</title>
+  </head>
+
+  <body>
+    <div>
+      <label>Nhap ho va ten </label>
+      <input type=text autofocus />
+    </div>
+
+
+    <script>
+      function attachListener(el)
+      {
+        if (!el) return;
+        el.addEventListener("select", (e) => {
+          console.log("target", el.nodeName);
+          console.log("event", e);
+        });
+      }
+
+      var input = document.querySelector("input");
+      attachListener(input);
+      attachListener(document);
+    </script>
+  </body>
+</html>
+
