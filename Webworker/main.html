@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Web worker</title>
+  </head>
+
+  <body>
+    <p>Post message: <output id="output"></p></output>
+  </body>
+
+  <script>
+    var worker = new Worker("worker.js");
+    worker.onmessage = function (e) {
+      document.getElementById("output").textContent = e.data;
+    }
+  </script>
+</html>
