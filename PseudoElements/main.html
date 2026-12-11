@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Pseudo Elements</title>
+    <style>
+p { color: red; font-size: 12pt }
+p::first-letter { color: green; font-size: 500% }
+p::first-line { color: blue }    </style>
+  </head>
+
+  <body>
+    <P>Some text that ends up on two lines</P>
+
+    Assuming that a line break will occur before the word "ends", the fictional tag sequence for this fragment might be:
+
+    <P>
+    <P::first-line>
+    <P::first-letter>
+    S
+    </P::first-letter>ome text that
+    </P::first-line>
+    ends up on two lines
+    </P>  </body>
+</html>
