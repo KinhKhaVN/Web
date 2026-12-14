@@ -1,0 +1,19 @@
+html
+{
+  background-color: #E8CC87;
+}
+
+[aria-hidden="true"]
+{
+  display: none;
+}
+
+[aria-hidden="false"]
+{
+  display: block;
+}
+
+#section-1
+{
+  color: red;
+}

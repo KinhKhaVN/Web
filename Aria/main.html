@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Aria</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <button aria-expanded=false aria-controls="section-1">
+      Section 1
+    </button>
+    <div id="section-1" aria-hidden=true>
+      Section 1
+    </div>
+    <div id="section-2" aria-hidden=false>
+      Noi dung bi an
+    </div>
+    <div id="section-3" aria-hidden=false>
+      Noi dung bi an
+    </div>
+
+    <script>
+      const btn = document.querySelector("[aria-controls='section-1']");
+
+      btn.addEventListener("click", () => {
+        const section_1 = document.getElementById("section-1");
+
+        if (section_1.getAttribute("aria-hidden") === "true")
+          section_1.setAttribute("aria-hidden", "false")
+        else
+          section_1.setAttribute("aria-hidden", "true")
+      });
+    </script>
+  </body>
+
+</html>
